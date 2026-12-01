@@ -1,0 +1,41 @@
+# ResearchFlow-AI Common Dependencies
+
+# Web Framework & API
+fastapi>=0.110.0
+uvicorn[standard]>=0.28.0
+pydantic>=2.6.0
+httpx>=0.27.0
+requests>=2.31.0
+
+# LLM & Multi-Agent Framework
+groq>=0.5.0
+langgraph>=0.0.30
+langchain>=0.1.15
+langchain-core>=0.1.40
+langchain-community>=0.0.32
+
+# Academic API Clients
+arxiv>=2.1.0
+semanticscholar>=0.7.0
+
+# PDF Parsing & Text Chunking
+pypdf>=4.1.0
+pdfplumber>=0.11.0
+langchain-text-splitters>=0.0.1
+
+# Embeddings & Vector Database
+chromadb>=0.4.24
+fastembed>=0.3.0
+tiktoken>=0.6.0
+
+# Data Persistence & Utilities
+aiosqlite>=0.20.0
+python-dotenv>=1.0.1
+reportlab>=4.1.0
+
+# Testing & Evaluation
+pytest>=8.1.0
+pytest-asyncio>=0.23.0
+requests-mock>=1.11.0
+rank-bm25>=0.2.2
+

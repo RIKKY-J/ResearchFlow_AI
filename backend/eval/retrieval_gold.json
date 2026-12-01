@@ -1,0 +1,68 @@
+[
+  {
+  "id": "gold_001",
+  "question": "In AR-RAG, what distribution is aligned with the distribution of retrieved patches?",
+  "expected_paper_id": "arxiv:2506.06962v3",
+  "expected_chunk_contains": "distribution of model-predicted patches with the distribution of retrieved patches"
+},
+{
+  "id": "gold_002",
+  "question": "What does AR-RAG do to keep retrieved visual references useful throughout image generation?",
+  "expected_paper_id": "arxiv:2506.06962v3",
+  "expected_chunk_contains": "retrieved visual references remain relevant throughout the generation process"
+},
+{
+  "id": "gold_003",
+  "question": "How does AR-RAG incorporate visual elements without relying on entire reference images?",
+  "expected_paper_id": "arxiv:2506.06962v3",
+  "expected_chunk_contains": "patch-level retrieval allows for precise integration of visual"
+},
+{
+  "id": "gold_004",
+  "question": "In AR-RAG's FAiD mechanism, what happens to blended retrieved features from one layer?",
+  "expected_paper_id": "arxiv:2506.06962v3",
+  "expected_chunk_contains": "is forwarded as input to the next FAiD module in deeper layers"
+},
+{
+  "id": "gold_005",
+  "question": "What is the mismatch between how fast humans take in sensory information versus how fast they can reason about it?",
+  "expected_paper_id": "arxiv:2504.13684v1",
+  "expected_chunk_contains": "109bitspersecond"
+},
+{
+  "id": "gold_006",
+  "question": "What kind of study did the researchers run, and in what setting, to learn how people want cognitive support?",
+  "expected_paper_id": "arxiv:2504.13684v1",
+  "expected_chunk_contains": "think-aloudstudyinanexhibitionsetting"
+},
+{
+  "id": "gold_007",
+  "question": "What structured representation does the paper propose for storing a user's knowledge, preferences, and past interactions?",
+  "expected_paper_id": "arxiv:2504.13684v1",
+  "expected_chunk_contains": "Knowledge graphs provide a structured method for representing user information"
+},
+{
+  "id": "gold_008",
+  "question": "Why is real-time fact-checking hard for people to do in everyday conversation?",
+  "expected_paper_id": "arxiv:2504.17204v1",
+  "expected_chunk_contains": "sociallyawkward,andpronetobeingforgotten"
+},
+{
+  "id": "gold_009",
+  "question": "What three things does the Factually paper cover about the system?",
+  "expected_paper_id": "arxiv:2504.17204v1",
+  "expected_chunk_contains": "designofFactually,itsimplementationusingexistingfact-checkingmechanisms"
+},
+{
+  "id": "gold_010",
+  "question": "How might gently prompting people toward reflective thinking help slow the spread of misinformation?",
+  "expected_paper_id": "arxiv:2504.17204v1",
+  "expected_chunk_contains": "nudgestoencouragereflectivethinkingcanmitigatethespreadofmisinformation"
+},
+{
+  "id": "gold_011",
+  "question": "What design paradigm, from Tan et al., inspired Factually, and how many core dimensions does it enhance human capability along?",
+  "expected_paper_id": "arxiv:2504.17204v1",
+  "expected_chunk_contains": "assistiveaugmentationasaparadigmthatenhanceshumancapabilitiesalongtwoprimarydimensions"
+}
+]
